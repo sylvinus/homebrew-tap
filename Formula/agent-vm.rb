@@ -25,17 +25,6 @@ class AgentVm < Formula
     end
   end
 
-  on_windows do
-    on_arm do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-windows-arm64.tar.gz"
-      sha256 "dfd8a954ed2eec86fd31455a75861509ce31567a2b76612de54b56bdf90a1826"
-    end
-    on_intel do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-windows-amd64.tar.gz"
-      sha256 "12a1fb70dfe6128da4ac6950153d436aea8af2d4308482178a3471f49dffa6de"
-    end
-  end
-
   def install
     bin.install "agent-vm"
   end
