@@ -5,23 +5,34 @@ class AgentVm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.1/agent-vm-0.3.1-darwin-arm64.tar.gz"
-      sha256 "f79c408f47d78d7d58a6509cb92e333f3b0b252af84e4ce4c1436b3e0ca350e6"
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-darwin-arm64.tar.gz"
+      sha256 "d3b2305e1bd03d5aaf5d693792097a3a8dec66ba181e58999b881d5f088f4f99"
     end
     on_intel do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.1/agent-vm-0.3.1-darwin-amd64.tar.gz"
-      sha256 "1a8310a6c469b3e00f2661fac6d6261b49a8a6238df3199134df6deb81022eaa"
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-darwin-amd64.tar.gz"
+      sha256 "9748a06b1376d63ed53b96584ee77e2d4bdd80513edadb01b7c5fb7c5ce7d3c8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.1/agent-vm-0.3.1-linux-arm64.tar.gz"
-      sha256 "c032a705941c77055ef01f5eefaf083f89343d31ea5f166919a338f2ddf40c94"
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-linux-arm64.tar.gz"
+      sha256 "445597edfaf48faf511ceb6e196a19f9835374a0542cef8666b17a14f058c869"
     end
     on_intel do
-      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.1/agent-vm-0.3.1-linux-amd64.tar.gz"
-      sha256 "a20e5d7cf5989fd7ad4559159e09fb55ada4a7fab8564b0334ecca4ed9110d3b"
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-linux-amd64.tar.gz"
+      sha256 "83fccb347d3176ebbe524fe9487d279ea32ba112f510fd5824e663a06b23a618"
+    end
+  end
+
+  on_windows do
+    on_arm do
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-windows-arm64.tar.gz"
+      sha256 "dfd8a954ed2eec86fd31455a75861509ce31567a2b76612de54b56bdf90a1826"
+    end
+    on_intel do
+      url "https://github.com/sylvinus/agent-vm/releases/download/v0.3.2/agent-vm-0.3.2-windows-amd64.tar.gz"
+      sha256 "12a1fb70dfe6128da4ac6950153d436aea8af2d4308482178a3471f49dffa6de"
     end
   end
 
